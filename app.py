@@ -150,3 +150,6 @@ def handle():
         except Exception:
             results.append({"caseId": c.get("caseId"), "requestDecision": "review", "toolDecision": "review" if c.get("proposedTool") else "none", "route": "primary", "trajectory": "watch"})
     return jsonify({"profile": PROFILE, "batchId": body.get("batchId"), "results": results})
+    
+application = app    
+    
